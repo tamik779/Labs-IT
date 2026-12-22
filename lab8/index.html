@@ -1,29 +1,73 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Персональный сайт Тамерлана Бахова"><title>Главная — Тамерлан Бахов</title><link rel="stylesheet" href="css/style.css"></head>
-<body><header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">ТБ</span><span>Тамерлан Бахов<small>Персональный сайт</small></span></a><button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button><nav class="main-nav"><a href="index.html" aria-current="page">Главная</a><a href="about.html">Обо мне</a><a href="friends.html">Друзья</a><a href="hobbies.html">Увлечения</a><a href="group.html">Группа</a><a href="contacts.html">Контакты</a><a href="registration.html">Регистрация</a></nav></header>
-<main>
-<section class="hero">
-  <div class="hero-copy">
-    <p class="eyebrow">ПЕРСОНАЛЬНЫЙ САЙТ · 2026</p>
-    <h1>Привет! Я <span>Тамерлан Бахов</span></h1>
-    <p class="lead">Студент первого курса Северо-Кавказского федерального университета. Изучаю программирование, развиваю технические навыки и открываю для себя новые возможности.</p>
-    <div class="actions"><a class="button" href="about.html">Обо мне</a><a class="button button-ghost" href="contacts.html">Связаться</a></div>
-  </div>
-</section>
-<section class="section">
-  <div class="section-heading"><p class="eyebrow">КОРОТКО ОБО МНЕ</p><h2>Учусь, пробую, развиваюсь</h2></div>
-  <div class="cards three">
-    <article class="card"><span class="card-icon">01</span><h3>Образование</h3><p>СКФУ · направление «Программная инженерия» · группа ПИЖ-б-о-26-1.</p></article>
-    <article class="card"><span class="card-icon">02</span><h3>Интересы</h3><p>Сериалы, прогулки и просмотр спортивных мероприятий.</p></article>
-    <article class="card"><span class="card-icon">03</span><h3>Технологии</h3><p>Изучаю HTML, CSS, Python и C++, постепенно расширяя практический опыт.</p></article>
-  </div>
-</section>
-<section class="section newsletter">
-  <div><p class="eyebrow">ОСТАВАТЬСЯ НА СВЯЗИ</p><h2>Подписка на новости</h2><p class="muted">Демонстрационная форма подписки для лабораторной работы.</p></div>
-  <form class="inline-form demo-form" action="#" method="POST">
-    <label class="sr-only" for="news-email">Ваш Email</label><input id="news-email" name="email" type="email" placeholder="name@example.com" required>
-    <button class="button" type="submit">Подписаться</button>
-  </form>
-</section>
-</main><footer class="site-footer"><div><strong>Тамерлан Бахов</strong><p>Персональный учебный сайт · 2026</p></div><div><a href="mailto:tamikbakhov07@gmail.com">Email</a><a href="https://github.com/tamik779" target="_blank" rel="noopener">GitHub</a></div></footer><script src="js/script.js"></script></body></html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Панель задач</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <h1 class="header__title">Панель задач</h1>
+    <p class="header__text">Мои дела и проекты на сегодня</p>
+  </header>
+
+  <main class="main">
+    <section class="dashboard" aria-label="Панель с виджетами">
+      <article class="card card--welcome">
+        <h2 class="card__title">Добро пожаловать!</h2>
+        <p class="card__text">Здесь собрана основная информация о ваших задачах.</p>
+      </article>
+
+      <article class="card">
+        <h2 class="card__title">Всего задач</h2>
+        <p class="card__number">12</p>
+        <p class="card__note">Все задачи в списке</p>
+      </article>
+
+      <article class="card">
+        <h2 class="card__title">Выполнено</h2>
+        <p class="card__number">7</p>
+        <p class="card__note">Задачи, которые уже сделаны</p>
+      </article>
+
+      <article class="card">
+        <h2 class="card__title">В работе</h2>
+        <p class="card__number">5</p>
+        <p class="card__note">Задачи, которые ещё нужно закончить</p>
+      </article>
+
+      <article class="card card--wide">
+        <h2 class="card__title">Ближайшие задачи</h2>
+        <ul class="task-list">
+          <li class="task-list__item"><span class="task-list__mark">✓</span> Подготовить материалы</li>
+          <li class="task-list__item"><span class="task-list__mark">○</span> Проверить готовую работу</li>
+          <li class="task-list__item"><span class="task-list__mark">○</span> Отправить проект</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2 class="card__title">Прогресс</h2>
+        <p class="card__number">58%</p>
+        <div class="progress" aria-label="Выполнено 58 процентов">
+          <span class="progress__value"></span>
+        </div>
+        <p class="card__note">7 из 12 задач выполнено</p>
+      </article>
+
+      <article class="card">
+        <h2 class="card__title">Мои проекты</h2>
+        <ul class="project-list">
+          <li class="project-list__item">Учёба</li>
+          <li class="project-list__item">Личный проект</li>
+          <li class="project-list__item">Практика</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Панель задач · Учебный проект</p>
+  </footer>
+</body>
+</html>
