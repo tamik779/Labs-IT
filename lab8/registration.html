@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Персональный сайт Тамерлана Бахова"><title>Регистрация — Тамерлан Бахов</title><link rel="stylesheet" href="css/style.css"></head>
+<body><header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">ТБ</span><span>Тамерлан Бахов<small>Персональный сайт</small></span></a><button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button><nav class="main-nav"><a href="index.html">Главная</a><a href="about.html">Обо мне</a><a href="friends.html">Друзья</a><a href="hobbies.html">Увлечения</a><a href="group.html">Группа</a><a href="contacts.html">Контакты</a><a href="registration.html" aria-current="page">Регистрация</a></nav></header>
+<main>
+<section class="page-intro"><p class="eyebrow">ДОПОЛНИТЕЛЬНОЕ ЗАДАНИЕ</p><h1>Регистрация участника</h1><p class="lead">Демонстрационная форма с разными типами полей, группировкой и проверкой данных.</p></section>
+<section class="section narrow"><form id="registration-form" class="card form-stack demo-form" action="#" method="POST" enctype="multipart/form-data">
+<fieldset><legend>Личные данные</legend>
+<div class="form-grid"><div><label for="first-name">Имя</label><input id="first-name" name="firstName" type="text" required minlength="2"></div><div><label for="last-name">Фамилия</label><input id="last-name" name="lastName" type="text" required minlength="2"></div></div>
+<label for="birth-date">Дата рождения</label><input id="birth-date" name="birthDate" type="date" required>
+<span class="field-label">Пол</span><div class="radio-row"><label class="check"><input type="radio" name="gender" value="Мужской" required> Мужской</label><label class="check"><input type="radio" name="gender" value="Женский"> Женский</label><label class="check"><input type="radio" name="gender" value="Не указывать"> Не указывать</label></div>
+<label for="country">Страна</label><select id="country" name="country" required><option value="">Выберите страну</option><option>Россия</option><option>Беларусь</option><option>Казахстан</option><option>Армения</option><option>Другая</option></select>
+<label for="photo">Загрузка фотографии</label><input id="photo" name="photo" type="file" accept="image/*">
+</fieldset>
+<fieldset><legend>Данные для входа</legend>
+<label for="reg-email">Email</label><input id="reg-email" name="email" type="email" required placeholder="name@example.com">
+<div class="form-grid"><div><label for="password">Пароль</label><input id="password" name="password" type="password" required minlength="8" autocomplete="new-password"></div><div><label for="password-confirm">Подтверждение пароля</label><input id="password-confirm" name="passwordConfirm" type="password" required minlength="8" autocomplete="new-password"></div></div>
+<label class="check"><input type="checkbox" name="agreement" required> Принимаю условия участия</label>
+</fieldset><button class="button" type="submit">Зарегистрироваться</button><p id="registration-status" class="form-status" aria-live="polite"></p>
+</form></section>
+</main><footer class="site-footer"><div><strong>Тамерлан Бахов</strong><p>Персональный учебный сайт · 2026</p></div><div><a href="mailto:tamikbakhov07@gmail.com">Email</a><a href="https://github.com/tamik779" target="_blank" rel="noopener">GitHub</a></div></footer><script src="js/script.js"></script></body></html>
