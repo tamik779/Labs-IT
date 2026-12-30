@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дашборд телеметрии БПЛА</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Внутренний CSS: точечное оформление уникального элемента -->
+    <style>
+        .page-note {
+            color: rgb(45, 115, 90);
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <header class="topbar">
+        <div class="brand">
+            <span class="brand-mark">БПЛА</span>
+            <div>
+                <p class="eyebrow">Система мониторинга</p>
+                <h1 id="page-title">Телеметрия полёта</h1>
+            </div>
+        </div>
+        <nav class="main-nav" aria-label="Основная навигация">
+            <a href="#metrics">Показатели</a>
+            <a href="#warnings">Предупреждения</a>
+            <a href="#flight-info">Сведения</a>
+        </nav>
+    </header>
+
+    <main class="dashboard">
+        <section class="intro" id="flight-info">
+            <div>
+                <p class="eyebrow">Текущий сеанс · аппарат БПЛА-03</p>
+                <h2>Состояние полёта</h2>
+                <p class="intro-text">Основные параметры и состояние бортовых систем.</p>
+            </div>
+            <span class="status-pill">● Полёт активен</span>
+        </section>
+
+        <section class="metrics" id="metrics" aria-label="Показатели телеметрии">
+            <article class="metric-card">
+                <p class="metric-label">Высота</p>
+                <p class="metric-value">120 <span>м</span></p>
+                <p class="metric-description">Относительно точки старта</p>
+            </article>
+            <article class="metric-card">
+                <p class="metric-label">Скорость</p>
+                <p class="metric-value">54 <span>км/ч</span></p>
+                <p class="metric-description">Текущая скорость</p>
+            </article>
+            <article class="metric-card battery-card">
+                <p class="metric-label">Заряд батареи</p>
+                <p class="metric-value">28 <span>%</span></p>
+                <div class="battery-track"><span></span></div>
+                <p class="metric-description">Требуется контроль заряда</p>
+            </article>
+        </section>
+
+        <section class="details-panel">
+            <div class="section-heading">
+                <h2>Параметры аппарата</h2>
+                <span class="small-label">Обновлено: 14:32:08</span>
+            </div>
+            <ul class="parameter-list">
+                <li><span>Спутники GPS</span><strong>12</strong></li>
+                <li><span>Качество сигнала</span><strong>Хорошее</strong></li>
+                <li><span>Режим управления</span><strong>Автоматический</strong></li>
+            </ul>
+            <label class="search-label" for="search-field">Поиск параметра</label>
+            <input id="search-field" type="text" placeholder="Например, GPS">
+        </section>
+
+        <section class="warnings-panel" id="warnings">
+            <div class="section-heading">
+                <h2>Предупреждения</h2>
+                <span class="warning-count">1 событие</span>
+            </div>
+            <article class="warning-item">
+                <span class="warning-icon">!</span>
+                <div>
+                    <h3>Низкий уровень заряда</h3>
+                    <p>Заряд батареи снизился до 28%. Рекомендуется подготовить аппарат к возвращению.</p>
+                    <p class="event-time">14:31:42 · Средний приоритет</p>
+                </div>
+            </article>
+        </section>
+
+        <footer class="page-footer">
+            <p class="page-note" style="text-decoration: underline;">Демонстрационная панель. Значения приведены для учебного примера.</p>
+        </footer>
+    </main>
+</body>
+</html>

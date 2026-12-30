@@ -1,0 +1,321 @@
+/* Базовые настройки страницы */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #f2f5f9;
+    color: #263445;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Шапка и навигация */
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 20px 6%;
+    background: #24364b;
+    color: #ffffff;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.brand-mark {
+    padding: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 8px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.eyebrow {
+    color: #9fb2c8;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+h1,
+h2,
+h3 {
+    font-weight: 600;
+}
+
+#page-title {
+    color: #ffffff;
+    font-size: 23px;
+    text-align: left;
+}
+
+.main-nav {
+    display: flex;
+    gap: 22px;
+}
+
+nav a {
+    color: #e6edf5;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover,
+nav a:focus {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* Основная область */
+.dashboard {
+    width: min(100% - 32px, 1050px);
+    margin: 32px auto;
+}
+
+.intro,
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.intro {
+    margin-bottom: 22px;
+}
+
+.intro h2,
+.section-heading h2 {
+    color: #24364b;
+    font-size: 21px;
+}
+
+.intro-text {
+    color: #68788a;
+    margin-top: 4px;
+}
+
+.status-pill {
+    padding: 7px 12px;
+    border-radius: 20px;
+    background: #e2f4eb;
+    color: #23734d;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* Карточки телеметрии */
+.metrics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.metric-card,
+.details-panel,
+.warnings-panel {
+    padding: 20px;
+    border: 1px solid #e1e7ee;
+    border-radius: 12px;
+    background: #ffffff;
+}
+
+.metric-card:first-child {
+    border-top: 3px solid #3979b9;
+}
+
+.metric-card:nth-child(2) {
+    border-top: 3px solid #269b83;
+}
+
+.metric-card:nth-child(3) {
+    border-top: 3px solid #d99a37;
+}
+
+.metric-label {
+    color: #68788a;
+    font-size: 14px;
+}
+
+.metric-value {
+    margin: 8px 0;
+    color: #24364b;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.metric-value span {
+    color: #7a8998;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.metric-description {
+    color: #8290a0;
+    font-size: 12px;
+}
+
+.battery-track {
+    height: 7px;
+    margin: 8px 0;
+    overflow: hidden;
+    border-radius: 5px;
+    background: #edf0f3;
+}
+
+.battery-track span {
+    display: block;
+    width: 28%;
+    height: 100%;
+    background: orange;
+}
+
+/* Сведения и предупреждения */
+.details-panel,
+.warnings-panel {
+    margin-bottom: 20px;
+}
+
+.small-label,
+.event-time {
+    color: #8290a0;
+    font-size: 12px;
+}
+
+.parameter-list {
+    margin: 14px 0;
+    list-style: none;
+}
+
+ul > li {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #edf0f3;
+    color: #68788a;
+}
+
+.parameter-list li:first-child strong {
+    color: #269b83;
+}
+
+.search-label {
+    display: block;
+    margin-bottom: 5px;
+    color: #68788a;
+    font-size: 13px;
+}
+
+[type="text"] {
+    width: 100%;
+    padding: 9px 11px;
+    border: 1px solid #cbd5df;
+    border-radius: 6px;
+    color: #263445;
+    font: inherit;
+}
+
+[type="text"]:focus {
+    border-color: #3979b9;
+    outline: 2px solid rgba(57, 121, 185, 0.18);
+}
+
+.warning-count {
+    color: #a65c16;
+    font-size: 13px;
+}
+
+.warning-item {
+    display: flex;
+    gap: 12px;
+    margin-top: 14px;
+    padding: 14px;
+    border-radius: 8px;
+    background: rgba(235, 166, 75, 0.13);
+}
+
+.warning-icon {
+    display: grid;
+    flex: 0 0 26px;
+    height: 26px;
+    place-items: center;
+    border-radius: 50%;
+    background: #e6a13e;
+    color: white;
+    font-weight: 700;
+}
+
+.warning-item h3 {
+    margin-bottom: 3px;
+    color: #8d5218;
+    font-size: 15px;
+}
+
+.warning-item p {
+    color: #6d5b48;
+    font-size: 13px;
+}
+
+.warning-item p::before {
+    content: "";
+}
+
+.warning-item p.event-time {
+    margin-top: 7px;
+    color: #8a7966;
+}
+
+/* Псевдоэлементы для оформления заголовков и текста */
+.section-heading h2::before {
+    content: "▎ ";
+    color: #3979b9;
+}
+
+.intro-text::first-letter {
+    color: #3979b9;
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.warning-item p:first-of-type::first-line {
+    letter-spacing: 0.1px;
+}
+
+/* Демонстрация каскада: более специфичное правило переопределяет общее */
+.metric-card .metric-value {
+    color: #24364b;
+}
+
+.battery-card .metric-value {
+    color: #a65c16;
+}
+
+.page-footer {
+    padding: 8px 0 20px;
+    text-align: center;
+}
+
+@media (max-width: 700px) {
+    .topbar,
+    .intro {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .main-nav {
+        flex-wrap: wrap;
+    }
+
+    .metrics {
+        grid-template-columns: 1fr;
+    }
+}
